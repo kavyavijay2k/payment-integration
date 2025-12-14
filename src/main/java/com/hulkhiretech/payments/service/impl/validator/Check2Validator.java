@@ -12,7 +12,7 @@ public class Check2Validator implements Validator{
 
 	@Override
 	public void validate(ReqPayment paymentDetails) {
-		log.info("We are in check1Validator class");
+		log.info("We are in check2Validator class");
 		
 	}
 

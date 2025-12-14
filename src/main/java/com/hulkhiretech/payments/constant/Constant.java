@@ -5,4 +5,5 @@ public class Constant {
 		
 	}
 	public static final String PAYMENTS_ENDPOINT = "/payments";
+	public static final String HMAC_SIGNATURE = "hmac-signature";
 }
